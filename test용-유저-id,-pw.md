@@ -1,3 +1,3 @@
-username: john  
-password: 1234  
+username: emy
+password: 1234asdf
 roles: user, admin
