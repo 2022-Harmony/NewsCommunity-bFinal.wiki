@@ -15,6 +15,7 @@
     <ul>
      <li>
        <a href="https://github.com/2022-Harmony/NewsCommunity-bFinal/wiki/7%EC%9B%94-8%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">0708</a>
+       <a href="https://github.com/2022-Harmony/NewsCommunity-bFinal/wiki/7%EC%9B%94-11%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">0711</a>
      </li>
     </ul>
   </details>
