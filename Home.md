@@ -1,6 +1,6 @@
 Welcome to the NewsCommunity-bFinal wiki!
 
-<h1>기록</h1>
+<h2>기록</h2>
   <details>
     <summary>
       팀 미팅
