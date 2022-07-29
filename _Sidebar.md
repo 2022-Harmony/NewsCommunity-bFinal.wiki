@@ -42,5 +42,20 @@
      <li>
        <a href="https://github.com/2022-Harmony/NewsCommunity-bFinal/wiki/7%EC%9B%94-18%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">0718</a>
      </li>
+     <li>
+       <a href="https://github.com/2022-Harmony/NewsCommunity-bFinal/wiki/7%EC%9B%94-19%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">0719</a>
+     </li>
+     <li>
+       <a href="https://github.com/2022-Harmony/NewsCommunity-bFinal/wiki/7%EC%9B%94-26%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">0726</a>
+     </li>
+     <li>
+       <a href="https://github.com/2022-Harmony/NewsCommunity-bFinal/wiki/7%EC%9B%94-27%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">0727</a>
+     </li>
+     <li>
+       <a href="https://github.com/2022-Harmony/NewsCommunity-bFinal/wiki/7%EC%9B%94-28%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">0728</a>
+     </li>
+     <li>
+       <a href="https://github.com/2022-Harmony/NewsCommunity-bFinal/wiki/7%EC%9B%94-29%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">0729</a>
+     </li>
     </ul>
   </details>
