@@ -1,10 +1,14 @@
-# **요청 헤더**
+- Table of Content
+
+[Auth](##Auth)
+
+## **요청 헤더**
 |헤더명|설명|
 |------|---|
 |Authorization|인증 시 발급받은 token<br/>`Bearer {token}`|
 |Content-Type|Request body content type 지정<br/>ex) `application/json`|
 
-# **오류 코드**
+## **오류 코드**
 |변수명|설명|
 |------|---|
 |statusCode|http 상태 코드|
@@ -28,3 +32,4 @@ ex)
   ]
 }
 ```
+## Auth
