@@ -121,6 +121,7 @@ ex)
 ## Users
 
 ## News
+![image](https://user-images.githubusercontent.com/101458083/182647023-5b3c8f2d-3b0c-424f-8121-3b002db36cc7.png)
 
 ## Bookmarks
 
