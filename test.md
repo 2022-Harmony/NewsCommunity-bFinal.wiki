@@ -43,8 +43,8 @@ ex)
 }
 ```
 ## Auth
-![image](https://user-images.githubusercontent.com/101458083/182646483-6ed292d9-43ff-41d4-b3fa-0ef7fe988f42.png)
-![image](https://user-images.githubusercontent.com/101458083/182646620-6877a12f-5097-44e5-b63e-251b8f724acb.png)
+![image](https://user-images.githubusercontent.com/101458083/182647241-a94b6ba9-47d9-4832-8ca9-1913df7a43aa.png)
+![image](https://user-images.githubusercontent.com/101458083/182647307-2b5b5742-8b45-4c94-8b52-8d8b4a8630e3.png)
 
 <table>
 <thead>
