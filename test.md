@@ -26,7 +26,7 @@
 | 400 | 잘못된 요청 |
 | 500 | 서버 내부 오류 발생 |
 
-ex) (null일 경우 생략)
+ex)
 ```
 {
   "statusCode": "400 BAD_REQUEST",
