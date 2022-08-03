@@ -21,10 +21,10 @@
 |errorList|오류 상세 정보|
 
 ## API 오류
-| HttpStatusCode | ErrorMessage | Description |
-|----------------|----------------|--------------------------------------|
-| 400 | Bad Request | 잘못된 요청 |
-| 500 | Internal server error | 서버 내부 오류 발생 |
+| HttpStatusCode | Description |
+|----------------|--------------------------------------|
+| 400 | 잘못된 요청 |
+| 500 | 서버 내부 오류 발생 |
 
 ex) 
 ```
