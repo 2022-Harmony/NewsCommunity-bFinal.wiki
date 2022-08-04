@@ -196,7 +196,20 @@ ex)
 
 [▲ 위로 가기](#)
 ## News
+
+
+<details>
+<summary>전체 뉴스 조회</summary>
+<div markdown="1">
+
 ![image](https://user-images.githubusercontent.com/101458083/182859468-9e0b1528-5cb7-4191-a058-bd2b89e07a3c.png)
+
+ Schema<br/>
+![image](https://user-images.githubusercontent.com/101458083/182862560-2ddd2441-1513-4d88-a566-e2f869d38f5c.png)
+
+</div>
+</details>
+
 ![image](https://user-images.githubusercontent.com/101458083/182859538-e0903e49-6f68-48fc-a89b-8fccd9d63bc1.png)
 ![image](https://user-images.githubusercontent.com/101458083/182859585-33bf53c7-0ce7-43dd-92a7-d0e7ffa31b4f.png)
 ![image](https://user-images.githubusercontent.com/101458083/182859637-c7cfaf28-fd59-465d-bfed-3fc928caef0b.png)
