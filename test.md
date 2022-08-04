@@ -1,4 +1,4 @@
-## 상세 API 명세
+## API 목록
 - [Auth](#auth)
 - [Users](#users)
 - [News](#news)
