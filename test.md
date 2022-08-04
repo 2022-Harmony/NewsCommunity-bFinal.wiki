@@ -43,6 +43,7 @@ ex)
 }
 ```
 ## Auth
+![image](https://user-images.githubusercontent.com/101458083/182859068-689f62ff-171f-47a2-ba6e-985a33b43803.png)
 ![image](https://user-images.githubusercontent.com/101458083/182647241-a94b6ba9-47d9-4832-8ca9-1913df7a43aa.png)
 ![image](https://user-images.githubusercontent.com/101458083/182647307-2b5b5742-8b45-4c94-8b52-8d8b4a8630e3.png)
 
@@ -193,7 +194,10 @@ ex)
 </table>
 
 ## News
-![image](https://user-images.githubusercontent.com/101458083/182647023-5b3c8f2d-3b0c-424f-8121-3b002db36cc7.png)
+![image](https://user-images.githubusercontent.com/101458083/182859468-9e0b1528-5cb7-4191-a058-bd2b89e07a3c.png)
+![image](https://user-images.githubusercontent.com/101458083/182859538-e0903e49-6f68-48fc-a89b-8fccd9d63bc1.png)
+![image](https://user-images.githubusercontent.com/101458083/182859585-33bf53c7-0ce7-43dd-92a7-d0e7ffa31b4f.png)
+![image](https://user-images.githubusercontent.com/101458083/182859637-c7cfaf28-fd59-465d-bfed-3fc928caef0b.png)
 
 <table>
 <thead>
