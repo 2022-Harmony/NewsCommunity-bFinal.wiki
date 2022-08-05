@@ -1,16 +1,22 @@
 ## API 목록
-- [Auth](#auth)
-- [Users](#users)
-- [News](#news)
-- [Bookmarks](#bookmarks)
-- [Comments](#comments)
-- [Supports](#supports)
+- [🔐 Auth](#-auth)
+- [👥 Users](#-users)
+- [📰 News](#-news)
+- [🔖 Bookmarks](#-bookmarks)
+- [💬 Comments](#-comments)
+- [🙌 Supports](#-supports)
 
 ## **요청 헤더**
 |헤더명|설명|
 |------|---|
 |Authorization|인증 시 발급받은 token<br/>`Bearer {token}`|
 |Content-Type|Request body content type 지정<br/>ex) `application/json`|
+
+## API 오류
+| HttpStatusCode | Description |
+|----------------|---------------|
+| 400 | 잘못된 요청 |
+| 500 | 서버 내부 오류 발생 |
 
 ## **오류 코드**
 |필드명|설명|
@@ -20,11 +26,6 @@
 |resultCode|요청한 api의 결과|
 |errorList|오류 상세 정보|
 
-## API 오류
-| HttpStatusCode | Description |
-|----------------|--------------------------------------|
-| 400 | 잘못된 요청 |
-| 500 | 서버 내부 오류 발생 |
 
 ex)
 ```
@@ -42,7 +43,7 @@ ex)
   ]
 }
 ```
-## Auth
+## 🔐 Auth
 ![image](https://user-images.githubusercontent.com/101458083/182859068-689f62ff-171f-47a2-ba6e-985a33b43803.png)
 ![image](https://user-images.githubusercontent.com/101458083/182647241-a94b6ba9-47d9-4832-8ca9-1913df7a43aa.png)
 ![image](https://user-images.githubusercontent.com/101458083/182647307-2b5b5742-8b45-4c94-8b52-8d8b4a8630e3.png)
@@ -120,7 +121,7 @@ ex)
 </table>
 
 [▲ 위로 가기](#)
-## Users
+## 👥 Users
 
 <table>
 <thead>
@@ -195,8 +196,7 @@ ex)
 </table>
 
 [▲ 위로 가기](#)
-## News
-
+## 📰 News
 
 <details>
 <summary>전체 뉴스 조회</summary>
@@ -287,7 +287,7 @@ ex)
 </table>
 
 [▲ 위로 가기](#)
-## Bookmarks
+## 🔖 Bookmarks
 
 ![image](https://user-images.githubusercontent.com/101458083/182858255-104feffa-290b-4cef-b16c-880c3b3c262e.png)
 ![image](https://user-images.githubusercontent.com/101458083/182858378-bcfbd873-034e-4ab1-a04b-6cc8486e72a6.png)
@@ -368,7 +368,7 @@ ex)
 </table>
 
 [▲ 위로 가기](#)
-## Comments
+## 💬 Comments
 
 
 ![image](https://user-images.githubusercontent.com/101458083/182860306-0932e40c-4a3d-495a-9658-5b03cb076439.png)
@@ -452,7 +452,7 @@ ex)
 </table>
 
 [▲ 위로 가기](#)
-## Supports
+## 🙌 Supports
 
 <table>
 <thead>
