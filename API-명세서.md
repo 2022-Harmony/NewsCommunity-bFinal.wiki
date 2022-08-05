@@ -700,6 +700,60 @@ ex)
 [▲ 위로 가기](#)
 ## 🙌 Supports
 
+<details>
+<summary>전체 게시글 조회</summary>
+<div markdown="1">
+
+![image](https://user-images.githubusercontent.com/101458083/183077383-6b44293a-db85-4806-acca-9749daa66928.png)
+
+＋ Responses Schema<br/>
+![image](https://user-images.githubusercontent.com/101458083/183077451-329f46de-8cee-4184-9492-35c5b8c11f33.png)
+
+</div>
+</details>
+<details>
+<summary>게시글 생성</summary>
+<div markdown="1">
+
+![image](https://user-images.githubusercontent.com/101458083/183079064-c54894dd-9e17-4984-b7fe-53b1241146d5.png)
+
+</div>
+</details>
+<details>
+<summary>게시글 수정</summary>
+<div markdown="1">
+
+![image](https://user-images.githubusercontent.com/101458083/183078489-0f3a8cd3-a879-4b5f-9961-2a6f9fd5b085.png)
+
+＋ Responses Schema<br/>
+게시글 식별 id<br/>![image](https://user-images.githubusercontent.com/101458083/183078643-e8570687-af8b-40f3-a7f0-052e47af7256.png)
+
+</div>
+</details>
+<details>
+<summary>게시글 삭제</summary>
+<div markdown="1">
+
+![image](https://user-images.githubusercontent.com/101458083/183078090-24cf23d3-9318-4843-8931-06b93312592a.png)
+
+＋ Responses Schema<br/>
+게시글 식별 id<br/>![image](https://user-images.githubusercontent.com/101458083/183078806-b9598e86-c1cf-4f6d-86eb-846a71d57978.png)
+
+</div>
+</details>
+<details>
+<summary>사용자의 게시글 조회</summary>
+<div markdown="1">
+
+![image](https://user-images.githubusercontent.com/101458083/183077834-94b160d7-2ebc-404a-bab2-d00df849fbfd.png)
+
+＋ Responses Schema<br/>
+![image](https://user-images.githubusercontent.com/101458083/183077451-329f46de-8cee-4184-9492-35c5b8c11f33.png)
+
+</div>
+</details>
+
+
 <table>
 <thead>
 <tr>
