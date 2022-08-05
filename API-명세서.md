@@ -717,6 +717,10 @@ ex)
 
 ![image](https://user-images.githubusercontent.com/101458083/183079064-c54894dd-9e17-4984-b7fe-53b1241146d5.png)
 
+＋ Request body Schema<br/>
+![image](https://user-images.githubusercontent.com/101458083/183079260-c665847d-9672-496a-9375-d12b0fae4789.png)
+
+
 </div>
 </details>
 <details>
@@ -724,6 +728,9 @@ ex)
 <div markdown="1">
 
 ![image](https://user-images.githubusercontent.com/101458083/183078489-0f3a8cd3-a879-4b5f-9961-2a6f9fd5b085.png)
+
+＋ Request body Schema<br/>
+![image](https://user-images.githubusercontent.com/101458083/183079402-ec435aaa-57e6-4098-af07-2e06adb8d821.png)
 
 ＋ Responses Schema<br/>
 게시글 식별 id<br/>![image](https://user-images.githubusercontent.com/101458083/183078643-e8570687-af8b-40f3-a7f0-052e47af7256.png)
