@@ -144,6 +144,108 @@ ex)
 [▲ 위로 가기](#)
 ## 👥 Users
 
+<details>
+<summary>사용자에 권한 부여</summary>
+<div markdown="1">
+
+![image](https://user-images.githubusercontent.com/101458083/183059821-0a763ca6-ee2a-490d-92fd-e88bee41369b.png)
+
+＋ Request body Schema<br/>
+![image](https://user-images.githubusercontent.com/101458083/183071035-9b2a8c96-21c9-4c8c-af69-42981c8e297a.png)
+
+
+</div>
+</details>
+
+
+<details>
+<summary>권한 추가</summary>
+<div markdown="1">
+
+![image](https://user-images.githubusercontent.com/101458083/183060080-bce17073-0b16-41ef-913c-2b0835a250e3.png)
+
+＋ Request body Schema<br/>
+![image](https://user-images.githubusercontent.com/101458083/183070933-f2637a10-626b-4581-b385-fa3ba8abab83.png)
+
+
+</div>
+</details>
+<details>
+<summary>전체 회원 조회</summary>
+<div markdown="1">
+
+![image](https://user-images.githubusercontent.com/101458083/183060205-a208479b-dca3-4e75-b45b-6163307d539a.png)
+
+</div>
+</details>
+</div>
+</details>
+<details>
+<summary>회원 가입</summary>
+<div markdown="1">
+
+![image](https://user-images.githubusercontent.com/101458083/183060251-c3b6b720-8515-437b-bb0f-118555809bd8.png)
+
+＋ Request body Schema<br/>
+![image](https://user-images.githubusercontent.com/101458083/183070747-ad0eb252-7ec4-4107-8e26-db397441a525.png)
+
+</div>
+</details>
+</div>
+</details>
+<details>
+<summary>ID 중복 확인</summary>
+<div markdown="1">
+
+![image](https://user-images.githubusercontent.com/101458083/183062449-c9746489-945e-47de-af4c-73c5ffde888e.png)
+
+＋ Request body Schema<br/>
+![image](https://user-images.githubusercontent.com/101458083/183069807-d7e8b2b8-4dbf-48a3-832b-6f01a815eafc.png)
+<br/><br/>＋ Responses Schema<br/>
+![image](https://user-images.githubusercontent.com/101458083/183062542-6ad7e009-e55e-41db-a3f1-269c72238c12.png)
+
+</div>
+</details>
+</div>
+</details>
+<details>
+<summary>인증된 사용자 ID 조회</summary>
+<div markdown="1">
+
+![image](https://user-images.githubusercontent.com/101458083/183060345-96f112f1-4da5-43d3-800a-43258f234c1d.png)
+
+</div>
+</details>
+<details>
+<summary>프로필 정보 조회</summary>
+<div markdown="1">
+
+![image](https://user-images.githubusercontent.com/101458083/183060400-b4434235-a866-4a8c-bd33-3385c58b494a.png)
+
+＋ Responses Schema<br/>
+![image](https://user-images.githubusercontent.com/101458083/183060888-c22c0734-957e-481a-890d-d92cf56d3f6c.png)
+
+
+</div>
+</details>
+<details>
+<summary>프로필 사진 URL 조회</summary>
+<div markdown="1">
+
+![image](https://user-images.githubusercontent.com/101458083/183060459-ef2e0a41-435e-462d-b701-9328edb2050f.png)
+
+</div>
+</details>
+<details>
+<summary>프로필 변경</summary>
+<div markdown="1">
+
+![image](https://user-images.githubusercontent.com/101458083/183060674-21178071-2582-4faf-bd38-b057092433e3.png)
+
+</div>
+</details>
+
+
 <table>
 <thead>
 <tr>
@@ -225,7 +327,7 @@ ex)
 
 ![image](https://user-images.githubusercontent.com/101458083/182859468-9e0b1528-5cb7-4191-a058-bd2b89e07a3c.png)
 
-＋ Schema<br/>
+＋ Responses Schema<br/>
 ![image](https://user-images.githubusercontent.com/101458083/182862560-2ddd2441-1513-4d88-a566-e2f869d38f5c.png)
 
 </div>
@@ -236,7 +338,7 @@ ex)
 
 ![image](https://user-images.githubusercontent.com/101458083/182859538-e0903e49-6f68-48fc-a89b-8fccd9d63bc1.png)
 
-＋ Schema<br/>
+＋ Responses Schema<br/>
 ![image](https://user-images.githubusercontent.com/101458083/183013423-78343f74-2d19-4005-8499-2eaaf44239e8.png)
 
 </div>
@@ -248,6 +350,10 @@ ex)
 <div markdown="1">
 
 ![image](https://user-images.githubusercontent.com/101458083/182859585-33bf53c7-0ce7-43dd-92a7-d0e7ffa31b4f.png)
+
+＋ Request body Schema<br/>
+![image](https://user-images.githubusercontent.com/101458083/183071188-bc6767e7-94e2-484b-8484-944a65e8629e.png)
+
 
 </div>
 </details>
@@ -342,7 +448,7 @@ ex)
 
 ![image](https://user-images.githubusercontent.com/101458083/182858255-104feffa-290b-4cef-b16c-880c3b3c262e.png)
 
-＋ Schema<br/>
+＋ Responses Schema<br/>
 ![image](https://user-images.githubusercontent.com/101458083/183013981-6d34aa65-ea50-4b3b-aa31-605aa3fa5341.png)
 
 </div>
@@ -353,6 +459,10 @@ ex)
 
 ![image](https://user-images.githubusercontent.com/101458083/182858378-bcfbd873-034e-4ab1-a04b-6cc8486e72a6.png)
 
+＋ Request body Schema<br/>
+![image](https://user-images.githubusercontent.com/101458083/183071306-d87e433a-9253-408c-b2f4-47fa9f4da145.png)
+
+
 </div>
 </details>
 <details>
@@ -360,6 +470,9 @@ ex)
 <div markdown="1">
 
 ![image](https://user-images.githubusercontent.com/101458083/182858442-c1ed8919-3758-440d-a231-e1b4264cf038.png)
+
+＋ Request body Schema<br/>
+![image](https://user-images.githubusercontent.com/101458083/183071532-e4b66eaf-345f-4a24-8967-b32cee750db1.png)
 
 </div>
 </details>
@@ -369,7 +482,7 @@ ex)
 
 ![image](https://user-images.githubusercontent.com/101458083/182858473-ee1f7c0a-e31f-4304-aefb-75639fe6b30f.png)
 
-＋ Schema<br/>
+＋ Responses Schema<br/>
 ![image](https://user-images.githubusercontent.com/101458083/183014047-28ddc7f7-d321-4ed8-9cf3-b74f4d4b11f2.png)
 
 </div>
@@ -457,7 +570,7 @@ ex)
 
 ![image](https://user-images.githubusercontent.com/101458083/183058135-086f2bd9-eac0-4c98-af0f-32c49f880f4a.png)
 
-＋ Schema<br/>
+＋ Responses Schema<br/>
 ![image](https://user-images.githubusercontent.com/101458083/183015205-49cf12d6-9ce5-489a-9b57-c28711f8baf9.png)
 
 </div>
@@ -468,7 +581,7 @@ ex)
 
 ![image](https://user-images.githubusercontent.com/101458083/183043012-a852bbd2-8f2d-48b5-9765-406ef57ff017.png)
 
-＋ Schema<br/>
+＋ Responses Schema<br/>
 ![image](https://user-images.githubusercontent.com/101458083/183015205-49cf12d6-9ce5-489a-9b57-c28711f8baf9.png)
 
 </div>
@@ -478,6 +591,9 @@ ex)
 <div markdown="1">
 
 ![image](https://user-images.githubusercontent.com/101458083/182860306-0932e40c-4a3d-495a-9658-5b03cb076439.png)
+
+＋ Request body Schema<br/>
+![image](https://user-images.githubusercontent.com/101458083/183071532-e4b66eaf-345f-4a24-8967-b32cee750db1.png)
 
 </div>
 </details>
@@ -503,7 +619,7 @@ ex)
 
 ![image](https://user-images.githubusercontent.com/101458083/182860119-7a0005f9-c7af-4d52-bc05-1c009b25ba0a.png)
 
-＋ Schema<br/>
+＋ Responses Schema<br/>
 ![image](https://user-images.githubusercontent.com/101458083/183014746-350196ad-1c02-48b3-bd4a-c81ce8acc9e9.png)
 
 </div>
