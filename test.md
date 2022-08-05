@@ -44,9 +44,30 @@ ex)
 }
 ```
 ## 🔐 Auth
+<details>
+<summary>로그인</summary>
+<div markdown="1">
+
 ![image](https://user-images.githubusercontent.com/101458083/182859068-689f62ff-171f-47a2-ba6e-985a33b43803.png)
+
+</div>
+</details>
+<details>
+<summary>토큰 갱신</summary>
+<div markdown="1">
+
 ![image](https://user-images.githubusercontent.com/101458083/182647241-a94b6ba9-47d9-4832-8ca9-1913df7a43aa.png)
+
+</div>
+</details>
+<details>
+<summary>로그아웃</summary>
+<div markdown="1">
+
 ![image](https://user-images.githubusercontent.com/101458083/182647307-2b5b5742-8b45-4c94-8b52-8d8b4a8630e3.png)
+
+</div>
+</details>
 
 <table>
 <thead>
@@ -204,15 +225,42 @@ ex)
 
 ![image](https://user-images.githubusercontent.com/101458083/182859468-9e0b1528-5cb7-4191-a058-bd2b89e07a3c.png)
 
- Schema<br/>
+＋ Schema<br/>
 ![image](https://user-images.githubusercontent.com/101458083/182862560-2ddd2441-1513-4d88-a566-e2f869d38f5c.png)
 
 </div>
 </details>
+<details>
+<summary>뉴스 상세 정보 조회</summary>
+<div markdown="1">
 
 ![image](https://user-images.githubusercontent.com/101458083/182859538-e0903e49-6f68-48fc-a89b-8fccd9d63bc1.png)
+
+＋ Schema<br/>
+![image](https://user-images.githubusercontent.com/101458083/183013423-78343f74-2d19-4005-8499-2eaaf44239e8.png)
+
+</div>
+</details>
+</div>
+</details>
+<details>
+<summary>뉴스 접근 기록</summary>
+<div markdown="1">
+
 ![image](https://user-images.githubusercontent.com/101458083/182859585-33bf53c7-0ce7-43dd-92a7-d0e7ffa31b4f.png)
+
+</div>
+</details>
+</div>
+</details>
+<details>
+<summary>조회수 업데이트</summary>
+<div markdown="1">
+
 ![image](https://user-images.githubusercontent.com/101458083/182859637-c7cfaf28-fd59-465d-bfed-3fc928caef0b.png)
+
+</div>
+</details>
 
 <table>
 <thead>
@@ -288,11 +336,44 @@ ex)
 
 [▲ 위로 가기](#)
 ## 🔖 Bookmarks
+<details>
+<summary>북마크 여부 확인</summary>
+<div markdown="1">
 
 ![image](https://user-images.githubusercontent.com/101458083/182858255-104feffa-290b-4cef-b16c-880c3b3c262e.png)
+
+＋ Schema<br/>
+![image](https://user-images.githubusercontent.com/101458083/183013981-6d34aa65-ea50-4b3b-aa31-605aa3fa5341.png)
+
+</div>
+</details>
+<details>
+<summary>북마크 생성</summary>
+<div markdown="1">
+
 ![image](https://user-images.githubusercontent.com/101458083/182858378-bcfbd873-034e-4ab1-a04b-6cc8486e72a6.png)
+
+</div>
+</details>
+<details>
+<summary>북마크 삭제</summary>
+<div markdown="1">
+
 ![image](https://user-images.githubusercontent.com/101458083/182858442-c1ed8919-3758-440d-a231-e1b4264cf038.png)
+
+</div>
+</details>
+<details>
+<summary>특정 회원의 북마크 일괄 조회</summary>
+<div markdown="1">
+
 ![image](https://user-images.githubusercontent.com/101458083/182858473-ee1f7c0a-e31f-4304-aefb-75639fe6b30f.png)
+
+＋ Schema<br/>
+![image](https://user-images.githubusercontent.com/101458083/183014047-28ddc7f7-d321-4ed8-9cf3-b74f4d4b11f2.png)
+
+</div>
+</details>
 
 
 <table>
@@ -370,14 +451,63 @@ ex)
 [▲ 위로 가기](#)
 ## 💬 Comments
 
+<details>
+<summary>댓글 조회</summary>
+<div markdown="1">
+
+![image](https://user-images.githubusercontent.com/101458083/183058135-086f2bd9-eac0-4c98-af0f-32c49f880f4a.png)
+
+＋ Schema<br/>
+![image](https://user-images.githubusercontent.com/101458083/183015205-49cf12d6-9ce5-489a-9b57-c28711f8baf9.png)
+
+</div>
+</details>
+<details>
+<summary>프로필 페이지에서 유저가 작성한 댓글 조회</summary>
+<div markdown="1">
+
+![image](https://user-images.githubusercontent.com/101458083/183043012-a852bbd2-8f2d-48b5-9765-406ef57ff017.png)
+
+＋ Schema<br/>
+![image](https://user-images.githubusercontent.com/101458083/183015205-49cf12d6-9ce5-489a-9b57-c28711f8baf9.png)
+
+</div>
+</details>
+<details>
+<summary>댓글 저장</summary>
+<div markdown="1">
 
 ![image](https://user-images.githubusercontent.com/101458083/182860306-0932e40c-4a3d-495a-9658-5b03cb076439.png)
 
+</div>
+</details>
+<details>
+<summary>댓글 수정</summary>
+<div markdown="1">
+
 ![image](https://user-images.githubusercontent.com/101458083/182860221-66986292-f6b6-40a5-8965-b7a812bd05e5.png)
+
+</div>
+</details>
+<details>
+<summary>댓글 삭제</summary>
+<div markdown="1">
 
 ![image](https://user-images.githubusercontent.com/101458083/182860178-f9cf2001-85a9-428a-8774-d1678f080567.png)
 
+</div>
+</details>
+<details>
+<summary>댓글 개수 조회</summary>
+<div markdown="1">
+
 ![image](https://user-images.githubusercontent.com/101458083/182860119-7a0005f9-c7af-4d52-bc05-1c009b25ba0a.png)
+
+＋ Schema<br/>
+![image](https://user-images.githubusercontent.com/101458083/183014746-350196ad-1c02-48b3-bd4a-c81ce8acc9e9.png)
+
+</div>
+</details>
 
 <table>
 <thead>
